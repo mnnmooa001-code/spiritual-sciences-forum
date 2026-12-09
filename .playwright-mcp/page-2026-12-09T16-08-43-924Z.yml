@@ -1,0 +1,15 @@
+- generic [ref=f2e3]:
+  - heading "Password protected site" [level=1] [ref=f2e5]
+  - generic [ref=f2e6]:
+    - paragraph [ref=f2e7]: Please enter your password to get access.
+    - generic [ref=f2e8]:
+      - textbox "Password" [active] [ref=f2e9]
+      - button "Submit" [ref=f2e10]
+  - generic [ref=f2e11]:
+    - link "Netlify" [ref=f2e12] [cursor=pointer]:
+      - /url: https://www.netlify.com/?utm_campaign=loops&utm_content=drop-gate&utm_id=2e238de2-5005-4dc7-a1a3-ffde01398179&utm_medium=owned&utm_source=default-page
+      - img "Netlify" [ref=f2e13]
+    - generic [ref=f2e16]:
+      - paragraph [ref=f2e17]: This site is powered by Netlify. Build and deploy your own site for free.
+      - link "Start building" [ref=f2e18] [cursor=pointer]:
+        - /url: https://netlify.new/?utm_campaign=loops&utm_content=drop-gate&utm_id=2e238de2-5005-4dc7-a1a3-ffde01398179&utm_medium=owned&utm_source=default-page

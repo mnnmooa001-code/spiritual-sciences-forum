@@ -1,0 +1,392 @@
+- generic [active] [ref=e1]:
+  - link "تواصل معنا عبر واتساب" [ref=e2] [cursor=pointer]:
+    - /url: https://wa.me/212640276750
+    - generic [ref=e3]: 
+  - banner [ref=e4]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: 
+        - generic [ref=e10]: مرحباً بكم في علوم روحانية حقيقية - منتدى متخصص في العلاج بالقرآن والعلوم الروحانية
+      - link " دخول الإدارة" [ref=e12] [cursor=pointer]:
+        - /url: "#login"
+        - generic [ref=e13]: 
+        - text: دخول الإدارة
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]: 
+        - generic [ref=e20]:
+          - heading "علوم روحانية حقيقية" [level=1] [ref=e21]
+          - paragraph [ref=e22]: أحلى منتدى للعلوم الروحانية والعلاج بالقرآن الكريم
+      - img "العلوم الروحانية" [ref=e24]
+    - navigation "القائمة الرئيسية" [ref=e25]:
+      - list [ref=e27]:
+        - listitem [ref=e28]:
+          - link " الرئيسية" [ref=e29] [cursor=pointer]:
+            - /url: "#home"
+            - generic [ref=e30]: 
+            - text: الرئيسية
+        - listitem [ref=e31]:
+          - link " الأقسام" [ref=e32] [cursor=pointer]:
+            - /url: "#categories"
+            - generic [ref=e33]: 
+            - text: الأقسام
+        - listitem [ref=e34]:
+          - link " أحدث المواضيع" [ref=e35] [cursor=pointer]:
+            - /url: "#latest"
+            - generic [ref=e36]: 
+            - text: أحدث المواضيع
+        - listitem [ref=e37]:
+          - link " إحصائيات" [ref=e38] [cursor=pointer]:
+            - /url: "#stats"
+            - generic [ref=e39]: 
+            - text: إحصائيات
+        - listitem [ref=e40]:
+          - link " تواصل معنا" [ref=e41] [cursor=pointer]:
+            - /url: "#contact"
+            - generic [ref=e42]: 
+            - text: تواصل معنا
+  - main [ref=e43]:
+    - generic [ref=e44]:
+      - region "إحصائيات المنتدى" [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]: 
+          - generic [ref=e49]:
+            - generic [ref=e50]: ٤
+            - generic [ref=e51]: أقسام رئيسية
+        - generic [ref=e52]:
+          - generic [ref=e53]: 
+          - generic [ref=e55]:
+            - generic [ref=e56]: ٣٤
+            - generic [ref=e57]: مواضيع
+        - generic [ref=e58]:
+          - generic [ref=e59]: 
+          - generic [ref=e61]:
+            - generic [ref=e62]: ١٢٦
+            - generic [ref=e63]: ردود
+        - generic [ref=e64]:
+          - generic [ref=e65]: 
+          - generic [ref=e67]:
+            - generic [ref=e68]: ١٬٠١٢
+            - generic [ref=e69]: أعضاء
+      - region "أقسام المنتدى" [ref=e70]:
+        - generic [ref=e71]:
+          - heading " أقسام المنتدى" [level=2] [ref=e72]:
+            - generic [ref=e73]: 
+            - text: أقسام المنتدى
+          - paragraph [ref=e74]: اختر القسم المناسب لتصفح المواضيع والاستفادة من العلوم الروحانية
+        - generic [ref=e75]:
+          - button "الدخول إلى قسم جلب الحبيبة" [ref=e76]:
+            - generic [ref=e77]: 
+            - generic [ref=e79]:
+              - heading "جلب الحبيبة" [level=3] [ref=e80]
+              - paragraph [ref=e81]: أقوى الطرق الروحانية لجلب الحبيبة ورد المطلقة بالقرآن الكريم
+              - generic [ref=e82]:
+                - generic [ref=e83]:
+                  - generic [ref=e84]: 
+                  - text: 8 مواضيع
+                - generic [ref=e85]:
+                  - generic [ref=e86]: 
+                  - text: 32 رد
+            - link "" [ref=e87] [cursor=pointer]:
+              - /url: "#category-1"
+          - button "الدخول إلى قسم رد المطلقة" [ref=e89]:
+            - generic [ref=e90]: 
+            - generic [ref=e92]:
+              - heading "رد المطلقة" [level=3] [ref=e93]
+              - paragraph [ref=e94]: طرق روحانية مجربة لرد المطلقة وإصلاح ذات البين بالدعاء والأذكار
+              - generic [ref=e95]:
+                - generic [ref=e96]:
+                  - generic [ref=e97]: 
+                  - text: 6 مواضيع
+                - generic [ref=e98]:
+                  - generic [ref=e99]: 
+                  - text: 24 رد
+            - link "" [ref=e100] [cursor=pointer]:
+              - /url: "#category-2"
+          - button "الدخول إلى قسم تسهيل الزواج" [ref=e102]:
+            - generic [ref=e103]: 
+            - generic [ref=e105]:
+              - heading "تسهيل الزواج" [level=3] [ref=e106]
+              - paragraph [ref=e107]: أدعية وأوراد قرآنية لتسهيل الزواج وتيسير الأمور المعقدة
+              - generic [ref=e108]:
+                - generic [ref=e109]:
+                  - generic [ref=e110]: 
+                  - text: 7 مواضيع
+                - generic [ref=e111]:
+                  - generic [ref=e112]: 
+                  - text: 28 رد
+            - link "" [ref=e113] [cursor=pointer]:
+              - /url: "#category-3"
+          - button "الدخول إلى قسم فك السحر" [ref=e115]:
+            - generic [ref=e116]: 
+            - generic [ref=e118]:
+              - heading "فك السحر" [level=3] [ref=e119]
+              - paragraph [ref=e120]: طرق شرعية لفك السحر والحسد والعين بالرقية الشرعية والقرآن
+              - generic [ref=e121]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]: 
+                  - text: 9 مواضيع
+                - generic [ref=e124]:
+                  - generic [ref=e125]: 
+                  - text: 41 رد
+            - link "" [ref=e126] [cursor=pointer]:
+              - /url: "#category-4"
+          - button "الدخول إلى قسم تنزيل الأموال" [ref=e128]:
+            - generic [ref=e129]: 
+            - generic [ref=e131]:
+              - heading "تنزيل الأموال" [level=3] [ref=e132]
+              - paragraph [ref=e133]: أوراد وأدعية لجلب الرزق وتنزيل الأموال والبركة في المال والتجارة
+              - generic [ref=e134]:
+                - generic [ref=e135]:
+                  - generic [ref=e136]: 
+                  - text: 5 مواضيع
+                - generic [ref=e137]:
+                  - generic [ref=e138]: 
+                  - text: 18 رد
+            - link "" [ref=e139] [cursor=pointer]:
+              - /url: "#category-5"
+          - button "الدخول إلى قسم علوم روحانية" [ref=e141]:
+            - generic [ref=e142]: 
+            - generic [ref=e144]:
+              - heading "علوم روحانية" [level=3] [ref=e145]
+              - paragraph [ref=e146]: مقالات وأبحاث في العلوم الروحانية والأسماء الحسنى والأذكار
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - generic [ref=e149]: 
+                  - text: 7 مواضيع
+                - generic [ref=e150]:
+                  - generic [ref=e151]: 
+                  - text: 13 رد
+            - link "" [ref=e152] [cursor=pointer]:
+              - /url: "#category-6"
+      - region "أحدث المواضيع" [ref=e154]:
+        - generic [ref=e155]:
+          - heading " أحدث المواضيع" [level=2] [ref=e156]:
+            - generic [ref=e157]: 
+            - text: أحدث المواضيع
+          - paragraph [ref=e158]: أحدث ما تم طرحه في المنتدى من مواضيع مفيدة
+        - table [ref=e160]:
+          - rowgroup [ref=e161]:
+            - row [ref=e162]:
+              - columnheader "الموضوع" [ref=e163]
+              - columnheader "القسم" [ref=e164]
+              - columnheader "الكاتب" [ref=e165]
+              - columnheader "الردود" [ref=e166]
+              - columnheader "المشاهدات" [ref=e167]
+              - columnheader "آخر مشاركة" [ref=e168]
+          - rowgroup [ref=e169]:
+            - row [ref=e170]:
+              - cell " مثبت أقوى طريقة لجلب الحبيبة بسورة يس - مجربة وفعالة طريقة روحانية قوية باستخدام سورة يس لجلب الحبيبة خلال 3 أيام..." [ref=e171]:
+                - generic [ref=e172]:
+                  - generic [ref=e173]:
+                    - generic [ref=e174]: 
+                    - text: مثبت
+                  - link "أقوى طريقة لجلب الحبيبة بسورة يس - مجربة وفعالة" [ref=e175] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=e176]: طريقة روحانية قوية باستخدام سورة يس لجلب الحبيبة خلال 3 أيام...
+              - cell "جلب الحبيبة" [ref=e177]
+              - cell " الشيخ أبو أحمد" [ref=e179]:
+                - generic [ref=e180]:
+                  - generic [ref=e181]: 
+                  - text: الشيخ أبو أحمد
+              - cell "12" [ref=e182]
+              - cell "1,245" [ref=e183]
+              - cell "منذ ساعتين" [ref=e184]
+            - row [ref=e185]:
+              - cell "رد المطلقة بالرقية الشرعية - تجربة شخصية تجربة ناجحة لرد المطلقة باستخدام الرقية الشرعية والأدعية المأثورة..." [ref=e186]:
+                - generic [ref=e187]:
+                  - link "رد المطلقة بالرقية الشرعية - تجربة شخصية" [ref=e188] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=e189]: تجربة ناجحة لرد المطلقة باستخدام الرقية الشرعية والأدعية المأثورة...
+              - cell "رد المطلقة" [ref=e190]
+              - cell " أم محمد" [ref=e192]:
+                - generic [ref=e193]:
+                  - generic [ref=e194]: 
+                  - text: أم محمد
+              - cell "8" [ref=e195]
+              - cell "892" [ref=e196]
+              - cell "منذ 5 ساعات" [ref=e197]
+            - row [ref=e198]:
+              - cell " نشط دعاء تيسير الزواج للعانس - مستجاب بإذن الله أدعية مأثورة من القرآن والسنة لتيسير الزواج وتعجيل النصيب..." [ref=e199]:
+                - generic [ref=e200]:
+                  - generic [ref=e201]:
+                    - generic [ref=e202]: 
+                    - text: نشط
+                  - link "دعاء تيسير الزواج للعانس - مستجاب بإذن الله" [ref=e203] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=e204]: أدعية مأثورة من القرآن والسنة لتيسير الزواج وتعجيل النصيب...
+              - cell "تسهيل الزواج" [ref=e205]
+              - cell " أخوكم في الله" [ref=e207]:
+                - generic [ref=e208]:
+                  - generic [ref=e209]: 
+                  - text: أخوكم في الله
+              - cell "15" [ref=e210]
+              - cell "2,156" [ref=e211]
+              - cell "منذ يوم" [ref=e212]
+            - row [ref=e213]:
+              - cell "علامات السحر الحقيقي وكيفية التفرقة بينه وبين المس دليل شامل للتمييز بين أعراض السحر والمس والعين والحسد..." [ref=e214]:
+                - generic [ref=e215]:
+                  - link "علامات السحر الحقيقي وكيفية التفرقة بينه وبين المس" [ref=e216] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=e217]: دليل شامل للتمييز بين أعراض السحر والمس والعين والحسد...
+              - cell "فك السحر" [ref=e218]
+              - cell " الراقي أبو سارة" [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]: 
+                  - text: الراقي أبو سارة
+              - cell "22" [ref=e223]
+              - cell "3,421" [ref=e224]
+              - cell "منذ 3 أيام" [ref=e225]
+            - row [ref=e226]:
+              - cell "ورد يومي لجلب الرزق وتنزيل الأموال المباركة أوراد وأذكار يومية مجربة لفتح أبواب الرزق والبركة في المال..." [ref=e227]:
+                - generic [ref=e228]:
+                  - link "ورد يومي لجلب الرزق وتنزيل الأموال المباركة" [ref=e229] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=e230]: أوراد وأذكار يومية مجربة لفتح أبواب الرزق والبركة في المال...
+              - cell "تنزيل الأموال" [ref=e231]
+              - cell " تاجر حلال" [ref=e233]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]: 
+                  - text: تاجر حلال
+              - cell "6" [ref=e236]
+              - cell "678" [ref=e237]
+              - cell "منذ 4 أيام" [ref=e238]
+            - row [ref=e239]:
+              - cell " جديد أسرار الأسماء الحسنى في العلوم الروحانية بحث معمق في تأثير الأسماء الحسنى وتطبيقاتها في العلاج الروحاني..." [ref=e240]:
+                - generic [ref=e241]:
+                  - generic [ref=e242]:
+                    - generic [ref=e243]: 
+                    - text: جديد
+                  - link "أسرار الأسماء الحسنى في العلوم الروحانية" [ref=e244] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=e245]: بحث معمق في تأثير الأسماء الحسنى وتطبيقاتها في العلاج الروحاني...
+              - cell "علوم روحانية" [ref=e246]
+              - cell " الباحث الروحاني" [ref=e248]:
+                - generic [ref=e249]:
+                  - generic [ref=e250]: 
+                  - text: الباحث الروحاني
+              - cell "4" [ref=e251]
+              - cell "432" [ref=e252]
+              - cell "منذ أسبوع" [ref=e253]
+        - link " عرض جميع المواضيع" [ref=e255] [cursor=pointer]:
+          - /url: "#categories"
+          - generic [ref=e256]: 
+          - text: عرض جميع المواضيع
+      - region "تنبيه مهم" [ref=e257]:
+        - generic [ref=e258]:
+          - generic [ref=e259]: 
+          - generic [ref=e261]:
+            - heading "تنبيه هام لجميع الزوار" [level=3] [ref=e262]
+            - paragraph [ref=e263]:
+              - text: هذا المنتدى
+              - strong [ref=e264]: للقراءة فقط
+              - text: ولا يسمح للزوار بكتابة مواضيع أو ردود. جميع المحتوى معروض للاستفادة العلمية والشرعية فقط.
+            - paragraph [ref=e265]:
+              - text: للاستفسارات والطلبات الروحانية، يرجى التواصل مع الإدارة عبر
+              - link "واتساب" [ref=e266] [cursor=pointer]:
+                - /url: https://wa.me/212640276750
+              - text: أو من خلال قسم "تواصل معنا".
+            - paragraph [ref=e267]: "\"وَقُلْ رَبِّ زِدْنِي عِلْمًا\" (طه: 114)"
+  - contentinfo [ref=e268]:
+    - generic [ref=e269]:
+      - generic [ref=e270]:
+        - generic [ref=e271]:
+          - generic [ref=e272]:
+            - generic [ref=e273]: 
+            - generic [ref=e274]: علوم روحانية حقيقية
+          - paragraph [ref=e275]: منتدى متخصص في العلوم الروحانية والعلاج بالقرآن الكريم والأدعية المأثورة. نقدم المعرفة الصحيحة المبنية على الكتاب والسنة.
+          - generic [ref=e276]:
+            - link "واتساب" [ref=e277] [cursor=pointer]:
+              - /url: https://wa.me/212640276750
+              - generic [ref=e278]: 
+            - link "فيسبوك" [ref=e279] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e280]: 
+            - link "تويتر" [ref=e281] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e282]: 
+            - link "يوتيوب" [ref=e283] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e284]: 
+        - generic [ref=e285]:
+          - heading "روابط سريعة" [level=4] [ref=e286]
+          - list [ref=e287]:
+            - listitem [ref=e288]:
+              - link " الرئيسية" [ref=e289] [cursor=pointer]:
+                - /url: "#home"
+                - generic [ref=e290]: 
+                - text: الرئيسية
+            - listitem [ref=e291]:
+              - link " الأقسام" [ref=e292] [cursor=pointer]:
+                - /url: "#categories"
+                - generic [ref=e293]: 
+                - text: الأقسام
+            - listitem [ref=e294]:
+              - link " أحدث المواضيع" [ref=e295] [cursor=pointer]:
+                - /url: "#latest"
+                - generic [ref=e296]: 
+                - text: أحدث المواضيع
+            - listitem [ref=e297]:
+              - link " الإحصائيات" [ref=e298] [cursor=pointer]:
+                - /url: "#stats"
+                - generic [ref=e299]: 
+                - text: الإحصائيات
+        - generic [ref=e300]:
+          - heading "أقسام المنتدى" [level=4] [ref=e301]
+          - list [ref=e302]:
+            - listitem [ref=e303]:
+              - link " جلب الحبيبة" [ref=e304] [cursor=pointer]:
+                - /url: "#category-1"
+                - generic [ref=e305]: 
+                - text: جلب الحبيبة
+            - listitem [ref=e306]:
+              - link " رد المطلقة" [ref=e307] [cursor=pointer]:
+                - /url: "#category-2"
+                - generic [ref=e308]: 
+                - text: رد المطلقة
+            - listitem [ref=e309]:
+              - link " تسهيل الزواج" [ref=e310] [cursor=pointer]:
+                - /url: "#category-3"
+                - generic [ref=e311]: 
+                - text: تسهيل الزواج
+            - listitem [ref=e312]:
+              - link " فك السحر" [ref=e313] [cursor=pointer]:
+                - /url: "#category-4"
+                - generic [ref=e314]: 
+                - text: فك السحر
+            - listitem [ref=e315]:
+              - link " تنزيل الأموال" [ref=e316] [cursor=pointer]:
+                - /url: "#category-5"
+                - generic [ref=e317]: 
+                - text: تنزيل الأموال
+            - listitem [ref=e318]:
+              - link " علوم روحانية" [ref=e319] [cursor=pointer]:
+                - /url: "#category-6"
+                - generic [ref=e320]: 
+                - text: علوم روحانية
+        - generic [ref=e321]:
+          - heading "تواصل معنا" [level=4] [ref=e322]
+          - list [ref=e323]:
+            - listitem [ref=e324]:
+              - generic [ref=e325]: 
+              - link "+212 6 40 27 67 50" [ref=e326] [cursor=pointer]:
+                - /url: https://wa.me/212640276750
+            - listitem [ref=e327]:
+              - generic [ref=e328]: 
+              - link "info@spiritual-sciences.com" [ref=e329] [cursor=pointer]:
+                - /url: mailto:info@spiritual-sciences.com
+            - listitem [ref=e330]:
+              - generic [ref=e331]: 
+              - text: المغرب - الدار البيضاء
+            - listitem [ref=e332]:
+              - generic [ref=e333]: 
+              - text: متاح 24/7 للتواصل
+      - generic [ref=e334]:
+        - paragraph [ref=e336]: © 2024 علوم روحانية حقيقية - جميع الحقوق محفوظة
+        - generic [ref=e337]:
+          - link "سياسة الخصوصية" [ref=e338] [cursor=pointer]:
+            - /url: "#"
+          - link "شروط الاستخدام" [ref=e339] [cursor=pointer]:
+            - /url: "#"
+          - link "إخلاء مسؤولية" [ref=e340] [cursor=pointer]:
+            - /url: "#"
