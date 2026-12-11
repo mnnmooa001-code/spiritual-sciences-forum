@@ -10,10 +10,6 @@
     // Configuration
     // ========================================
     const CONFIG = {
-        adminCredentials: {
-            username: 'admin',
-            password: 'admin123'
-        },
         whatsappNumber: '212640276750',
         animationDuration: 300,
         toastDuration: 4000
@@ -155,32 +151,8 @@
     // ========================================
     function handleLogin(event) {
         event.preventDefault();
-
-        const username = elements.usernameInput.value.trim();
-        const password = elements.passwordInput.value;
-
-        if (!username || !password) {
-            showToast('error', 'خطأ', 'يرجى ملء جميع الحقول');
-            return;
-        }
-
-        setLoadingState(true);
-
-        // Simulate API call
-        setTimeout(() => {
-            if (username === CONFIG.adminCredentials.username && password === CONFIG.adminCredentials.password) {
-                state.isLoggedIn = true;
-                closeModal(elements.loginModal);
-                openModal(elements.adminModal);
-                showToast('success', 'مرحباً', 'تم تسجيل الدخول بنجاح كمسؤول');
-                elements.loginForm.reset();
-            } else {
-                showToast('error', 'فشل الدخول', 'اسم المستخدم أو كلمة المرور غير صحيحة');
-                elements.passwordInput.value = '';
-                elements.passwordInput.focus();
-            }
-            setLoadingState(false);
-        }, 800);
+        showToast('warning', 'لوحة الإدارة غير مفعلة', 'هذه نسخة ثابتة من الموقع ولا تحتوي على خادم آمن لإدارة المحتوى. لا تدخل بيانات دخول هنا.');
+        if (elements.loginForm) elements.loginForm.reset();
     }
 
     function setLoadingState(loading) {
@@ -505,7 +477,7 @@
 
         console.log('🕌 علوم روحانية حقيقية - المنتدى جاهز');
         console.log('📱 واتساب:', CONFIG.whatsappNumber);
-        console.log('👤 تسجيل دخول المسؤول: admin / admin123');
+
     }
 
     // ========================================
