@@ -1,0 +1,24 @@
+---
+layout: null
+title: جميع المقالات
+description: تصفح مقالات منتدى العلوم الروحانية.
+permalink: /posts/
+---
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جميع المقالات | {{ site.title }}</title>
+<meta name="description" content="تصفح جميع المقالات المنشورة في {{ site.title }}.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>.posts-wrap{max-width:1000px;margin:40px auto;padding:24px}.post-card{background:#fff;padding:22px;margin:16px 0;border-radius:12px;box-shadow:0 4px 16px #0000000d}.post-card h2{font-size:1.3rem}.post-card p{margin-top:8px}.post-date{color:#778;font-size:.9rem}</style>
+</head>
+<body><main class="posts-wrap"><a href="{{ '/' | relative_url }}">العودة للرئيسية</a><h1>جميع المقالات</h1>
+{% assign published_posts = site.posts | sort: "date" | reverse %}
+{% for post in published_posts %}
+<article class="post-card"><p class="post-date">{{ post.date | date: "%Y-%m-%d" }} · {{ post.category }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | escape }}</p></article>
+{% else %}<p>لا توجد مقالات منشورة حالياً. ستظهر المقالات هنا بعد إضافتها من لوحة الإدارة.</p>{% endfor %}
+</main></body></html>
