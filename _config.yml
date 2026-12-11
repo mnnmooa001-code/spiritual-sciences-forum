@@ -1,0 +1,22 @@
+title: "منتدى العلوم الروحانية"
+description: "مقالات وأدلة معرفية متاحة للقراءة العامة"
+url: "https://mnnmooa001-code.github.io"
+baseurl: "/spiritual-sciences-forum"
+lang: ar
+timezone: Asia/Riyadh
+markdown: kramdown
+permalink: /posts/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: ar
+      author: "إدارة المنتدى"
+      robots: "index,follow"
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    .article-shell{max-width:900px;margin:40px auto;padding:28px;background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+    .article-shell h1{font-size:clamp(1.8rem,4vw,2.5rem);margin:16px 0}
+    .article-meta{color:#687785;font-size:.92rem;margin-bottom:24px}
+    .article-body{font-size:1.08rem;line-height:2.05;color:#263746}
+    .article-body h2,.article-body h3{margin:28px 0 12px}
+    .article-body p,.article-body ul,.article-body ol{margin:0 0 18px}
+    .article-body img{border-radius:12px;margin:20px auto}
+    .article-back{display:inline-block;margin:18px 0}
+  </style>
+</head>
+<body>
+  <main class="article-shell">
+    <a class="article-back" href="{{ '/' | relative_url }}">العودة إلى الرئيسية</a>
+    <article>
+      <header>
+        <p>{{ page.category }}</p>
+        <h1>{{ page.title | escape }}</h1>
+        <div class="article-meta">نُشر في <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time> · {{ page.author | default: "إدارة المنتدى" | escape }}</div>
+        {% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+      </header>
+      <div class="article-body">{{ content }}</div>
+    </article>
+  </main>
+</body>
+</html>
